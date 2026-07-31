@@ -44,10 +44,9 @@ img{
 select{
     border: none;
     outline: none;
+    cursor: pointer;
     /* background-color: aqua; */
     
-}
-.from,.to{
 }
 
 .dropdown i{
@@ -70,4 +69,7 @@ h2{
 input{
     /* text-align: center; */
     font-size: 1.25rem;
+}
+.from,.to,#swap{
+    cursor: pointer;
 }
