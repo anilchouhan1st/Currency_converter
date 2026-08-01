@@ -23,6 +23,24 @@ input,button{
     border: none;
 }
 
+button ,.btn{
+    width: 100%;
+    padding: 12px;
+    background: #7494ec;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background: #6884d3;
+}
+
 .dropdown{
     /* background-color: red; */
     display: flex;
@@ -52,13 +70,13 @@ select{
 .dropdown i{
     margin-top: 1rem;
 }
-form button{
+/* form button{
     height: 3rem;
     background-color: #af4d98;
     color: #fff;
     font-size: 1.25rem;
     cursor: pointer;
-}
+} */
 form input{
     border:0.1rem solid lightgray;
     height: 2rem;
@@ -72,4 +90,9 @@ input{
 }
 .from,.to,#swap{
     cursor: pointer;
+}
+.msg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
