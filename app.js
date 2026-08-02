@@ -5,6 +5,9 @@ let btn=document.querySelector("form button");
 const dropdownSelect=document.querySelectorAll(".dropdown select");
 let msg=document.querySelector(".msg");
 let swapbtn = document.querySelector("#swap");
+const mode = document.querySelector("#btn");
+const body = document.querySelector("body")
+let cnt=0;
 
 for(let select of dropdownSelect){
     for(CurrCode in countryList){
@@ -56,4 +59,20 @@ swapbtn.addEventListener("click",()=>{
     updateFlag(toCurr);
     btn.click();
 });
-
+mode.addEventListener("click",()=>{
+    if(cnt%2==0){
+        mode.innerText="Light Mode";
+        body.style.background="#121212";
+        body.style.color="white"
+        cnt++
+         choices.addEventListener("mouseover",()=>{
+         choices.style.background="white";
+    });
+    }
+    else{
+        mode.innerText="Dark Mode";
+        body.style.background="white";
+        body.style.color="black"
+        cnt++;
+    }
+})
